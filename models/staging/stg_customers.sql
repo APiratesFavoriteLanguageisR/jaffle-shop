@@ -13,7 +13,7 @@ renamed as (
         ----------  ids
         id as customer_id,
 
-        'demo' as source_label
+        'demo' as source_label,
 
         ---------- text
         name as customer_name
